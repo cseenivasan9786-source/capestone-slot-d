@@ -1,0 +1,6 @@
+{
+  "name": "Comparative Cloud Resource & Dynamic Scaling Evaluator",
+  "description": "Comparative evaluation of virtualized cloud resource utilization, dynamic reactive and proactive scaling, and operational cost efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
